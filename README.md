@@ -154,4 +154,4 @@ Validation failures return `422` with an `errors` object keyed by field name.
 ## Author
 
 - Name: Irfath
-- GitHub: https://github.com/YOUR_USERNAME/task-manager
+- GitHub: https://github.com/irfathmostofa/task-manager
